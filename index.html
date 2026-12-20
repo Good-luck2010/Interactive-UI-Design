@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Interactive UI Design</title>
+</head>
+<body>
+    <header>
+        <strong>Button Craft UI</strong>
+        <button id="themeToggle">Dark Mode 🌙</button>
+    </header>
+
+
+    <hr>
+
+
+    <main>
+        <h1>Interactive CSS & Vanilla JS Button Collection</h1>
+        <p class="p-text">Modular, accessible micro-interactions built with zero dependencies.</p>
+
+        <section class="grid">
+            <article class="card" id="card">
+                <p class="specP">01 / PHYSICS</p>
+                <h2>Magnetic Neon</h2>
+                <div class="stage">
+                    <button type="button" class="btn btn-magnetic" data-magnetic>
+                        <span>Explore Component &rarr;</span>
+                    </button>
+                </div>
+                <div class="card-footer">
+                    <button type="button" class="copy-trigger" data-code="retro">&lt;&gt; Copy Code</button>
+                </div>
+            </article>
+
+
+            <article class="card" id="card">
+                <p class="specP">02 / INTERACTION</p>
+                <h2>Ripple Effect</h2>
+                <div class="stage">
+                    <button type="button" class="btn btn-ripple" data-ripple>
+                         Click Me
+                     </button>
+                </div>
+                <div class="card-footer">
+                    <button type="button" class="copy-trigger" data-code="ripple">&lt;&gt; Copy Code</button>
+                </div>
+            </article>
+
+
+            <article class="card" id="card">
+                <p class="specP">03 / 3D TACTILE</p>
+                <h2>3D Retro Push</h2>
+                <div class="stage">
+                    <button type="button" class="btn btn-retro">
+                        PRESS START
+                    </button>
+                </div>
+                <div class="card-footer">
+                    <button type="button" class="copy-trigger" data-code="retro">&lt;&gt; Copy Code</button>
+                </div>
+            </article>
+        </section>
+    </main>
+
+
+
+    <dialog id="code-modal" class="modal">
+        <div class="modal-header">
+            <h3 id="modal-title">Component Code</h3>
+            <button type="button" id="close-modal" aria-label="Close modal">&times;</button>
+        </div>
+
+        <pre><code id="code-output"></code></pre>
+
+        <div class="modal-actions">
+            <button type="button" id="copy-btn" class="btn-primary">Copy to Clipboard</button>
+        </div>
+    </dialog>
+
+
+    <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --fg: #111111;
+}
+
+body.dark-mode{
+  color-scheme: dark;
+  --bg: #121212;
+  --fg: #f5f5f5;
+}
+
+article.dark-mod {
+  color-scheme: dark;
+  --bg: #141821;
+  --fg: #f5f5f5;
+}
+
+#themeToggle.dar-mode {
+  color-scheme: dark;
+  --bg: #141821;
+  --fg: #f5f5f5;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+
+/* Header */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1.5rem 3.5rem;
+}
+
+#themeToggle{
+    background-color: var(--bg);
+    border: 1px solid rgb(89, 84, 84);
+    border-radius: 14px;
+    color: var(--fg);
+    padding: 7px 15px;
+    cursor: pointer;
+}
+
+main{
+    margin: 2.5rem 3rem;
+}
+
+h1{
+    margin-bottom: 0.7rem;
+}
+
+.p-text{
+    color: #9ca3af;
+    margin-bottom: 1rem;
+}
+
+/* Main Grid */
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.card{
+    border: 1px solid rgb(204, 197, 197);
+    padding: 1.25rem;
+    display: flex;
+    background-color: var(--bg);
+    border-radius: 14px;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 230px;
+}
+
+.card h2{
+    font-size: 1.05rem;
+    margin-top: 0.2rem;
+
+}
+
+.specP{
+    font-size: 0.7rem;
+    color: #9ca3af;
+    letter-spacing: 0.08em;;
+}
+
+.stage {
+  display: grid;
+  place-items: center;
+  padding: 2rem 0;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.copy-trigger {
+    border: 1px solid #9ca3af;
+    background: transparent;
+    color: #64748b;
+    padding: 0.35rem 0.7rem;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    border: none;
+    border: 1px solid rgba(15, 23, 42, 0.1);
+    transition: color 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    /* border: 1px solid #9ca3af; */
+}
+
+.copy-trigger:hover {
+    color: #0f172a;
+    border-color: orange;
+}
+
+.btn {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  position: relative;
+}
+
+
+/* 01 Magnetic */
+.btn-magnetic{
+    background-color: #141821;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    border: 1px solid orange;
+    padding: 12px 20px;
+    box-shadow: 0 0 20px rgba(248, 207, 56, 0.35), inset 0 0 12px rgba(247, 131, 85, 0.317);
+    transition: transform 0.15s ease-out, box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-magnetic:hover {
+    box-shadow: 0 0 28px rgba(226, 248, 56, 0.6), inset 0 0 16px rgba(247, 180, 85, 0.5);
+}
+
+
+/* 02 Ripple */
+.btn-ripple{
+    background-color: rgba(246, 160, 62, 0.896);
+    padding: 0.9rem 1.5rem;
+    border-radius: 7px;
+}
+
+.ripple-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+  transform: scale(0);
+  animation: ripple-anim 0.6s linear;
+  pointer-events: none;
+}
+
+@keyframes ripple-anim {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+
+/* 03 Retro */
+.btn-retro{
+    background-color: rgba(84, 53, 17, 0.782);
+    padding: 0.9rem 1.5rem;
+    border-radius: 7px;
+    color: #f8fafc;
+    letter-spacing: 0.06em;
+    box-shadow: 0 6px 0 #0f172a;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn-retro:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 #0f172a;
+}
+
+/* Modal Styles */
+.modal {
+  margin: auto;
+  background: white;
+  color: #0f172a;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  border-radius: 14px;
+  padding: 1.5rem;
+  width: min(90vw, 540px);
+}
+
+.modal::backdrop {
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.modal-header button {
+  background: none;
+  border: none;
+  color: #0f172a;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+pre {
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.btn-primary {
+  background: orange;
+  color: #0b0d12;
+  font-weight: 600;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
